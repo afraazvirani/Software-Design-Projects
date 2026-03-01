@@ -1,14 +1,3 @@
-# 📚 C++ Academic Projects Collection
-
-![C++](https://img.shields.io/badge/Language-C++-blue.svg)
-![OOP](https://img.shields.io/badge/Concepts-OOP-green.svg)
-![Console App](https://img.shields.io/badge/Type-Console%20Applications-orange.svg)
-![Status](https://img.shields.io/badge/Project-Academic-blueviolet.svg)
-
-This repository contains two C++ console-based academic projects demonstrating problem-solving, function design, and object-oriented programming principles.
-
----
-
 # 🚦 Project 1: Toll Rate Calculator
 
 ## 📌 Overview
@@ -89,10 +78,5 @@ Students with a GPA of **3.5 or higher** are added to the Dean’s List and disp
 - STL containers (e.g., vector)
 - Conditional filtering logic
 
----
 
-# 🚀 How to Run
 
-### Compile
-```bash
-g++ filename.cpp -o program
